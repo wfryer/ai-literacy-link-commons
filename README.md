@@ -543,7 +543,7 @@ the direction of the project together.
 - **Wes Fryer** — Media Education Lab / Providence Day School, Charlotte NC
 [wesfryer.com](https://wesfryer.com) | BlueSky: @wesfryer.com
 - **Catharine Reznicek** — Ithaca College
-- **Scott Moss** — (affiliation TBD)
+- **Scott Moss** — (National University, Learn and Live Consulting)
 - **Caitlin Byers** — Frontier Learning Lab, University of Montana
 - **Jason Neiffer** — Digital Learning Academy, Montana
 
@@ -620,4 +620,4 @@ When opening this project in Claude Code for the first time, use this prompt:
 
 *This README is the founding specification document for AILC.
 It was developed collaboratively in June 2026 as part of a vibe coding
-and open-web advocacy project by the Media Education
+and open-web advocacy project by the Media Education Lab. *
